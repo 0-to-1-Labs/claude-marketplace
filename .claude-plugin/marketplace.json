@@ -21,7 +21,7 @@
         "url": "https://github.com/0-to-1-Labs/codex-pr-review.git"
       },
       "description": "Review a pull request using a dual-family pipeline (OpenAI Codex + Claude) with a cross-family grounded verifier and a deterministic lint/typecheck/test floor.",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "author": {
         "name": "John P. Sasser"
       }
@@ -56,8 +56,8 @@
         "source": "url",
         "url": "https://github.com/0-to-1-Labs/gemini.git"
       },
-      "description": "Google Gemini media skills for Claude Code: image generation and editing (Nano Banana Pro), video (Omni, Veo), music (Lyria), text-to-speech, and video/audio/PDF/YouTube understanding. One GEMINI_API_KEY, one skill per service.",
-      "version": "2.1.0",
+      "description": "Google Gemini media skills for Claude Code: image generation and editing (Nano Banana Pro, Nano Banana 2.1), video generation and editing (Omni 1.2), music (Lyria 3.5), text-to-speech with voice remixing, and video/audio/PDF/YouTube understanding (Gemini 4). One GEMINI_API_KEY, one skill per service; requests are not stored with Google.",
+      "version": "3.0.0",
       "author": {
         "name": "John P. Sasser"
       }
@@ -68,8 +68,8 @@
         "source": "url",
         "url": "https://github.com/0-to-1-Labs/iac-tools.git"
       },
-      "description": "Infrastructure as Code toolkit: security-scan (Checkov floor plus LLM analysis, NIST 800-53 / FedRAMP mapping, validated remediation, SARIF), threat-model (STRIDE threats and attack paths derived from the resource graph), and diagram-generator (architecture diagrams with Nano Banana). Terraform, CloudFormation, Kubernetes, Docker Compose. Replaces iac-security-scan and iac-diagram-generator.",
-      "version": "2.0.0",
+      "description": "Infrastructure as Code toolkit for Claude Code: security scanning with NIST 800-53 / FedRAMP mapping and validated remediation (security-scan), STRIDE threat models with attack paths derived from the resource graph (threat-model), and architecture diagrams rendered with Nano Banana (diagram-generator). Terraform, CloudFormation, Kubernetes, Docker Compose. One shared parser.",
+      "version": "2.1.0",
       "author": {
         "name": "John P. Sasser"
       }
@@ -80,8 +80,8 @@
         "source": "url",
         "url": "https://github.com/0-to-1-Labs/codex-dispatch.git"
       },
-      "description": "Route a prompt to OpenAI Codex (GPT-6 sol/astra/luna) via /codex and get a synthesized answer back — like delegating to a subagent. Read-only by default; write mode only on request.",
-      "version": "2.0.0",
+      "description": "Route a prompt to OpenAI Codex (GPT-6.2 sol/astra, GPT-6.1 terra, GPT-6 luna) via /codex and get a synthesized answer back — like delegating to a subagent. Read-only by default; write mode only on request.",
+      "version": "2.1.0",
       "author": {
         "name": "John P. Sasser"
       }
